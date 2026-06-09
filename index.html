@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NORDIC WOODS | Premium Men's Essentials</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <header class="main-header">
+        <a href="#" class="brand-logo" onclick="cerrarCarrito()">NORDIC <span>WOODS</span></a>
+        <nav class="nav-menu">
+            <a href="#coleccion" class="nav-link" onclick="cerrarCarrito()">Colección</a>
+            <a href="#experiencia" class="nav-link" onclick="cerrarCarrito()">Opiniones</a>
+            <a href="#contacto" class="nav-link" onclick="cerrarCarrito()">Contacto</a>
+        </nav>
+        <div class="header-actions">
+            <button class="cart-btn" onclick="toggleCarrito()" aria-label="Ver bolsa de compras">
+                <i data-lucide="shopping-bag"></i>
+                <span class="cart-badge">0</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="rate-monitor-bar">
+        <div class="monitor-container">
+            <span class="rate-badge-live">● TASAS BCV</span>
+            <p>💵 USD: <strong>580.00 Bs.</strong> | 💶 EUR: <strong>700.00 Bs.</strong></p>
+            <span class="rate-info">(Conversión exacta automatizada en tu orden de pago)</span>
+        </div>
+    </div>
+
+    <div id="contenido-tienda">
+        
+        <section class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="hero-container">
+                <span class="hero-subtitle">Edición Especial Venezuela</span>
+                <h1 class="hero-title">El arte del <span>cuidado masculino</span> a tu alcance.</h1>
+                <p class="hero-text">Fórmulas avanzadas, higiene íntima y barbería profesional con los mejores precios del mercado nacional.</p>
+                <div class="hero-cta">
+                    <a href="#coleccion" class="btn-primary">Explorar Catálogo</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="coleccion" class="products-section">
+            <div class="section-header">
+                <h2>Catálogo de Productos</h2>
+                <p>Explora nuestras categorías y arma tu rutina de cuidado diario.</p>
+                
+                <div class="filter-container">
+                    <button class="btn-filter active" onclick="filtrarProductos('todos')">Todos</button>
+                    <button class="btn-filter" onclick="filtrarProductos('grooming')">Grooming & Cabello</button>
+                    <button class="btn-filter" onclick="filtrarProductos('intimo')">Cuidado Íntimo</button>
+                    <button class="btn-filter" onclick="filtrarProductos('aseo')">Aseo Diario</button>
+                    <button class="btn-filter" onclick="filtrarProductos('skincare')">Skin Care</button>
+                </div>
+            </div>
+
+            <div class="products-grid">
+                
+                <div class="product-card" data-category="grooming">
+                    <div class="product-image-wrapper">
+                        <span class="badge-tag">Popular</span>
+                        <img src="https://images.unsplash.com/photo-1626015713026-d8309cdc91e2?q=80&w=400&auto=format&fit=crop" alt="Aceite Elixir de Cedro">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Grooming</span>
+                        <h3>Aceite Elixir de Cedro (Barba)</h3>
+                        <p class="product-price">$8.50</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Aceite Elixir de Cedro (Barba)')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="grooming">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?q=80&w=400&auto=format&fit=crop" alt="Cera Arcilla Mate">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Grooming</span>
+                        <h3>Cera Arcilla Alta Fijación Mate</h3>
+                        <p class="product-price">$6.00</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Cera Arcilla Alta Fijación Mate')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="grooming">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?q=80&w=400&auto=format&fit=crop" alt="Bálsamo de Crecimiento Minoxidil">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Grooming</span>
+                        <h3>Bálsamo para Barba con Minoxidil 5%</h3>
+                        <p class="product-price">$12.50</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Bálsamo para Barba con Minoxidil 5%')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="grooming">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1608248597481-496100c8c836?q=80&w=400&auto=format&fit=crop" alt="Pomada Base Agua">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Grooming</span>
+                        <h3>Pomada Base Agua Efecto Brillo</h3>
+                        <p class="product-price">$5.50</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Pomada Base Agua Efecto Brillo')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="grooming">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=400&auto=format&fit=crop" alt="Shampoo Matizador Canas">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Grooming</span>
+                        <h3>Shampoo Matizador de Canas</h3>
+                        <p class="product-price">$7.00</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Shampoo Matizador de Canas')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="grooming">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=400&auto=format&fit=crop" alt="Espuma de Afeitar Precisión">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Grooming</span>
+                        <h3>Espuma de Afeitar Hidratante Menta</h3>
+                        <p class="product-price">$4.00</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Espuma de Afeitar Hidratante Menta')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="grooming">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1585751119414-ef2636f8aede?q=80&w=400&auto=format&fit=crop" alt="Loción Aftershave Eucalipto">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Grooming</span>
+                        <h3>Loción Aftershave Anti-Irritación</h3>
+                        <p class="product-price">$5.00</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Loción Aftershave Anti-Irritación')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="grooming">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1617897903246-719242758050?q=80&w=400&auto=format&fit=crop" alt="Serum Activador de Foliculos">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Grooming</span>
+                        <h3>Tónico Capilar Anticaída Biotina</h3>
+                        <p class="product-price">$11.00</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Tónico Capilar Anticaída Biotina')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="grooming">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1593487568077-cfc8b0e774f7?q=80&w=400&auto=format&fit=crop" alt="Gel de Peinado Extra Fuerte">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Grooming</span>
+                        <h3>Gel Técnico de Peinado de Larga Duración</h3>
+                        <p class="product-price">$3.50</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Gel Técnico de Peinado de Larga Duración')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="intimo">
+                    <div class="product-image-wrapper">
+                        <span class="badge-tag">pH Balanceado</span>
+                        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=400&auto=format&fit=crop" alt="Gel Íntimo Purificante">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cuidado Íntimo</span>
+                        <h3>Gel Íntimo Purificante (Menta)</h3>
+                        <p class="product-price">$6.50</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Gel Íntimo Purificante (Menta)')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="intimo">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1619451334792-150fd785ee74?q=80&w=400&auto=format&fit=crop" alt="Bálsamo Confort Seco">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cuidado Íntimo</span>
+                        <h3>Bálsamo Desodorante Confort Seco Zona Íntima</h3>
+                        <p class="product-price">$5.80</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Bálsamo Desodorante Confort Seco Zona Íntima')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="intimo">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=400&auto=format&fit=crop" alt="Jabón Íntimo Carbón Activado">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cuidado Íntimo</span>
+                        <h3>Jabón de Ducha Íntimo Carbón Activado</h3>
+                        <p class="product-price">$6.00</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Jabón de Ducha Íntimo Carbón Activado')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="intimo">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=400&auto=format&fit=crop" alt="Crema Hidratante Protectora">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cuidado Íntimo</span>
+                        <h3>Crema Hidratante Anti-Fricción Deportiva</h3>
+                        <p class="product-price">$7.50</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Crema Hidratante Anti-Fricción Deportiva')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="intimo">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?q=80&w=400&auto=format&fit=crop" alt="Toallitas Húmedas Masculinas">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cuidado Íntimo</span>
+                        <h3>Toallitas Húmedas Íntimas Extra Frescor (x30)</h3>
+                        <p class="product-price">$3.80</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Toallitas Húmedas Íntimas Extra Frescor (x30)')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="intimo">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1526550517342-e086b357551e?q=80&w=400&auto=format&fit=crop" alt="Spray Desodorante Íntimo">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cuidado Íntimo</span>
+                        <h3>Spray Desodorante Íntimo Ph Neutral</h3>
+                        <p class="product-price">$4.80</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Spray Desodorante Íntimo Ph Neutral')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="intimo">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=400&auto=format&fit=crop" alt="Suero Post Depilación">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cuidado Íntimo</span>
+                        <h3>Suero Calmante Post-Depilación Masculina</h3>
+                        <p class="product-price">$8.00</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Suero Calmante Post-Depilación Masculina')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="intimo">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1532187863486-abf9d39d6618?q=80&w=400&auto=format&fit=crop" alt="Gel Antibacteriano Zonas Delicadas">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cuidado Íntimo</span>
+                        <h3>Gel Higienizante Refrescante de Bolsillo</h3>
+                        <p class="product-price">$3.50</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Gel Higienizante Refrescante de Bolsillo')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="intimo">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519751138087-5bf79df62d5b?q=80&w=400&auto=format&fit=crop" alt="Talco Líquido Premium">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cuidado Íntimo</span>
+                        <h3>Talco Líquido Sin Almidón Anti-Humedad</h3>
+                        <p class="product-price">$6.20</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Talco Líquido Sin Almidón Anti-Humedad')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="aseo">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1607006342456-ba275cd3475f?q=80&w=400&auto=format&fit=crop" alt="Barra exfoliante">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Aseo Diario</span>
+                        <h3>Barra Exfoliante de Arcilla</h3>
+                        <p class="product-price">$3.50</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Barra Exfoliante de Arcilla')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="aseo">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1547887537-6158d64c35b3?q=80&w=400&auto=format&fit=crop" alt="Shampoo Anticaída">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Aseo Diario</span>
+                        <h3>Shampoo Anticaída Estimulante Café</h3>
+                        <p class="product-price">$6.80</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Shampoo Anticaída Estimulante Café')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="aseo">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1556229174-5e42a09e45af?q=80&w=400&auto=format&fit=crop" alt="Gel de Baño Bergamota">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Aseo Diario</span>
+                        <h3>Gel de Baño Corporal Bergamota y Roble</h3>
+                        <p class="product-price">$5.00</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Gel de Baño Corporal Bergamota y Roble')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="aseo">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?q=80&w=400&auto=format&fit=crop" alt="Desodorante Clínico">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Aseo Diario</span>
+                        <h3>Desodorante Clínico Barra Invisible 72h</h3>
+                        <p class="product-price">$4.50</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Desodorante Clínico Barra Invisible 72h')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="aseo">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=400&auto=format&fit=crop" alt="Jabón de Manos Antibacterial">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Aseo Diario</span>
+                        <h3>Jabón de Manos Líquido Eucalipto</h3>
+                        <p class="product-price">$3.20</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Jabón de Manos Líquido Eucalipto')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="aseo">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?q=80&w=400&auto=format&fit=crop" alt="Shampoo Anticaspa">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Aseo Diario</span>
+                        <h3>Shampoo Anticaspa Control Grasa Mentol</h3>
+                        <p class="product-price">$6.00</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Shampoo Anticaspa Control Grasa Mentol')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="aseo">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?q=80&w=400&auto=format&fit=crop" alt="Acondicionador Nutritivo">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Aseo Diario</span>
+                        <h3>Acondicionador Nutritivo Queratina Extrema</h3>
+                        <p class="product-price">$5.50</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Acondicionador Nutritivo Queratina Extrema')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="aseo">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=400&auto=format&fit=crop" alt="Crema Corporal Piel Seca">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Aseo Diario</span>
+                        <h3>Crema Corporal de Hidratación Rápida</h3>
+                        <p class="product-price">$7.00</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Crema Corporal de Hidratación Rápida')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="aseo">
+                    <div class="product-image-wrapper">
+                        <span class="badge-tag">Lujo</span>
+                        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=400&auto=format&fit=crop" alt="Oud & Ash Parfum">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Perfumería</span>
+                        <h3>Oud & Ash Eau de Parfum</h3>
+                        <p class="product-price">$28.00</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Oud & Ash Eau de Parfum')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1608248597481-496100c8c836?q=80&w=400&auto=format&fit=crop" alt="Bálsamo nocturno">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Skin Care</span>
+                        <h3>Bálsamo Regenerador Nocturno</h3>
+                        <p class="product-price">$9.50</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Bálsamo Regenerador Nocturno')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=400&auto=format&fit=crop" alt="Sérum Hialurónico">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Skin Care</span>
+                        <h3>Sérum Ácido Hialurónico + Vitamina C</h3>
+                        <p class="product-price">$12.00</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Sérum Ácido Hialurónico + Vitamina C')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?q=80&w=400&auto=format&fit=crop" alt="Limpiador Facial Carbón">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Skin Care</span>
+                        <h3>Limpiador Facial Carbón Activado Anti-Grasa</h3>
+                        <p class="product-price">$5.00</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Limpiador Facial Carbón Activado Anti-Grasa')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?q=80&w=400&auto=format&fit=crop" alt="Protector Solar Mate">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Skin Care</span>
+                        <h3>Protector Solar Gel Mate FPS 50</h3>
+                        <p class="product-price">$9.00</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Protector Solar Gel Mate FPS 50')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?q=80&w=400&auto=format&fit=crop" alt="Contorno de Ojos Ojeras">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Skin Care</span>
+                        <h3>Crema Contorno de Ojos Anti-Fatiga</h3>
+                        <p class="product-price">$8.50</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Crema Contorno de Ojos Anti-Fatiga')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?q=80&w=400&auto=format&fit=crop" alt="Exfoliante Microesferas">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Skin Care</span>
+                        <h3>Gel Exfoliante Facial de Albaricoque</h3>
+                        <p class="product-price">$4.80</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Gel Exfoliante Facial de Albaricoque')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?q=80&w=400&auto=format&fit=crop" alt="Tónico Árbol de Té">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Skin Care</span>
+                        <h3>Tónico Facial Astringente Árbol de Té</h3>
+                        <p class="product-price">$4.20</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Tónico Facial Astringente Árbol de Té')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1590156546746-c58d2f163a56?q=80&w=400&auto=format&fit=crop" alt="Mascarilla Peel Off">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Skin Care</span>
+                        <h3>Mascarilla Negra Peel-Off Anti-Puntos Negros</h3>
+                        <p class="product-price">$3.80</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Mascarilla Negra Peel-Off Anti-Puntos Negros')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1614859324967-bdf461fcf769?q=80&w=400&auto=format&fit=crop" alt="Crema Hidratante Piel Grasa">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Skin Care</span>
+                        <h3>Crema Hidratante Matificante Ligera</h3>
+                        <p class="product-price">$7.20</p>
+                        <button class="btn-add-to-cart" onclick="addToCart('Crema Hidratante Matificante Ligera')">Añadir bolsa</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="experiencia" class="reviews-section">
+            <div class="section-header">
+                <h2>Opiniones de la Comunidad</h2>
+                <p>Lo que opinan nuestros clientes en el país.</p>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"El Gel Íntimo Purificante mantiene la frescura todo el día. El envío a Valencia llegó sumamente rápido."</p>
+                    <span class="review-author">— Carlos Mendoza</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Tenía dudas con el perfume Oud & Ash, pero la fijación es espectacular. Deja una estela elegante de madera."</p>
+                    <span class="review-author">— Alejandro Silva</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Excelente atención por WhatsApp. Me asesoraron perfectamente con el aceite de cedro para la barba."</p>
+                    <span class="review-author">— Javier Rondón</span>
+                </div>
+            </div>
+
+            <div class="comment-form-container">
+                <h3>Comparte tu Experiencia</h3>
+                <form id="feedback-form" onsubmit="enviarComentario(event)">
+                    <div class="rating-input">
+                        <span>Tu Puntuación:</span>
+                        <div class="stars-selector">
+                            <input type="radio" id="star5" name="rate" value="5" checked><label for="star5">★</label>
+                            <input type="radio" id="star4" name="rate" value="4"><label for="star4">★</label>
+                            <input type="radio" id="star3" name="rate" value="3"><label for="star3">★</label>
+                            <input type="radio" id="star2" name="rate" value="2"><label for="star2">★</label>
+                            <input type="radio" id="star1" name="rate" value="1"><label for="star1">★</label>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" id="form-name" placeholder="Tu Nombre" required>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="form-comment" rows="3" placeholder="Escribe tu comentario positivo..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Publicar Reseña</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <section id="seccion-carrito" class="checkout-section hidden">
+        <div class="section-header">
+            <button class="btn-back" onclick="cerrarCarrito()">← Volver a la Tienda</button>
+            <h2>Tu Bolsa de Compra & Pago</h2>
+            <p>Verifica tus productos y reporta tu pago de forma directa.</p>
+        </div>
+
+        <div class="checkout-container">
+            <div class="checkout-box summary-box">
+                <h3>Resumen de Cuenta</h3>
+                <div class="summary-details">
+                    <p>Productos en la cesta: <strong id="checkout-count">0</strong></p>
+                    
+                    <div id="lista-items-carrito" class="items-list-container">
+                        </div>
+                    
+                    <hr class="divider">
+                    <div class="price-row master-total-row">
+                        <span>TOTAL UNIFICADO EN DIVISAS:</span>
+                        <strong class="usd-total">$<span id="total-usd">0.00</span></strong>
+                    </div>
+                    <div class="price-row ves-row master-total-row">
+                        <span>TOTAL UNIFICADO EN BOLÍVARES:</span>
+                        <strong class="ves-total"><span id="total-ves">0,00</span> Bs.</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="checkout-box methods-box">
+                <h3>Método de Pago (Venezuela / Int.)</h3>
+                <div class="payment-methods-grid">
+                    <label class="method-card">
+                        <input type="radio" name="payment" value="pagomovil" checked onchange="cambiarInstrucciones('pagomovil')">
+                        <div class="method-details"><span class="method-icon">📱</span><span class="method-title">Pago Móvil</span></div>
+                    </label>
+                    <label class="method-card">
+                        <input type="radio" name="payment" value="binance" onchange="cambiarInstrucciones('binance')">
+                        <div class="method-details"><span class="method-icon">🔶</span><span class="method-title">Binance Pay</span></div>
+                    </label>
+                    <label class="method-card">
+                        <input type="radio" name="payment" value="zinli" onchange="cambiarInstrucciones('zinli')">
+                        <div class="method-details"><span class="method-icon">💳</span><span class="method-title">Zinli</span></div>
+                    </label>
+                    <label class="method-card">
+                        <input type="radio" name="payment" value="paypal" onchange="cambiarInstrucciones('paypal')">
+                        <div class="method-details"><span class="method-icon">🅿️</span><span class="method-title">PayPal</span></div>
+                    </label>
+                </div>
+
+                <div class="payment-instructions" id="instrucciones-caja">
+                    <h4>Datos para Pago Móvil:</h4>
+                    <p><strong>Banco:</strong> Banesco (0134)</p>
+                    <p><strong>Teléfono:</strong> 0412-3214567</p>
+                    <p><strong>Cédula:</strong> V-26.123.456</p>
+                </div>
+
+                <form class="payment-receipt-form" onsubmit="confirmarPago(event)">
+                    <div class="input-group">
+                        <input type="text" id="pay-reference" placeholder="Número de Referencia / ID de Transacción" required>
+                    </div>
+                    <button type="submit" class="btn-primary btn-block">Confirmar Transacción</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="premium-footer" id="contacto">
+        <div class="footer-container">
+            <div class="footer-info-box">
+                <h4>NORDIC WOODS</h4>
+                <p>Elevando el estándar del cuidado masculino diario.</p>
+            </div>
+            <div class="footer-info-box">
+                <h4>Contacto Directo</h4>
+                <p>📞 +58 (212) 555-8932</p>
+                <p>💬 WhatsApp: +58 (412) 321-4567</p>
+                <p>✉️ contacto@nordicwoods.com.ve</p>
+            </div>
+            <div class="footer-info-box">
+                <h4>Ubicación</h4>
+                <p>Av. Francisco de Miranda, Chacao. Caracas, Venezuela.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NORDIC WOODS. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>lucide.createIcons();</script>
+    <script src="app.js"></script>
+</body>
+</html>
